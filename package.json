@@ -15,10 +15,13 @@
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "test": "node --test --import tsx test/**/*.test.ts",
+    "test:watch": "node --test --watch --import tsx test/**/*.test.ts",
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
     "@types/node": "^25.0.9",
+    "tsx": "^4.21.0",
     "typescript": "^5.0.0"
   }
 }
