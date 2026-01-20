@@ -1,16 +1,24 @@
 {
-  "name": "copilot-cli-wakatime",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "name": "@geeknees/copilot-cli-wakatime",
+  "version": "0.1.0",
+  "description": "WakaTime heartbeats for GitHub Copilot CLI hooks",
+  "license": "MIT",
+  "author": "geeknees",
+  "type": "module",
+  "bin": {
+    "copilot-cli-wakatime": "dist/cli.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
   "devDependencies": {
-    "typescript": "^5.9.3"
+    "@types/node": "^25.0.9",
+    "typescript": "^5.0.0"
   }
 }
